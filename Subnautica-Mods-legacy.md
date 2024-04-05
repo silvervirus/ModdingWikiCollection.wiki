@@ -52,4 +52,6 @@ Legacy
 ***
 **xilni**
 [[xilni's github mod page]](https://github.com/xilni/SubnauticaMods)
-
+***
+**jbeast291**
+[[jbeast291 legacy mods]](https://github.com/jbeast291/Subnautica-mod/releases/tag/EighthRelease)
