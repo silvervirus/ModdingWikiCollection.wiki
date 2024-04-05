@@ -33,4 +33,10 @@ Legacy
 6. [[ReefBalance]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/ReefBalance.zip)
 7. [[Auroresource]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/Auroresource.zip)
 
+***
+
+**repkin's**
 [[repkin's terraforming-mod]](https://github.com/repkins/subnautica-terraforming-mod/releases/tag/v1.4.2)
+***
+**PrimeSonic**
+[[PrimeSonicSubnauticaMods]](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/releases/tag/Aug5_2021)
