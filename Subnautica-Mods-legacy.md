@@ -1,7 +1,7 @@
 Legacy
 
 ***
-
+**LeeTwentyThree mods **
 [Lee23-LegacySubnauticaMods](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/blob/main/Downloads/DownloadPages/ModDownloads-Subnautica.md)
 ***
 
@@ -11,15 +11,15 @@ Legacy
 3. [[EldritchCarMaker My Legacy Subnautica Mods]](https://github.com/EldritchCarMaker/My-Subnautica-Mods/blob/main/SubnauticaMods.md)
 
 ***
- 
+**MrPurple**
 [MrPurple's Legacy Mods Subnautica and BelowZero](https://github.com/MrPurple6411/My-Subnautica-Mods/releases/tag/3.26.2022)
 
 ***
- 
+**DaWrecka**
 [[DaWrecka's mods Legacy]](https://github.com/DaWrecka/Beta-Mods/tree/main/Subnautica)
 
 ***
-
+**Metious**
 [[Metious's mods Legacy]](https://github.com/LeeTwentyThree/MetiousSubnauticaMods)
 
 ***
