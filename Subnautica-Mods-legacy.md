@@ -32,3 +32,5 @@ Legacy
 5. [[Exscansion]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/Exscansion.zip)
 6. [[ReefBalance]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/ReefBalance.zip)
 7. [[Auroresource]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/Auroresource.zip)
+
+[[repkin's terraforming-mod]](https://github.com/repkins/subnautica-terraforming-mod/releases/tag/v1.4.2)
