@@ -49,3 +49,7 @@ Legacy
 ***
 **zorgesho**
 [[zorgesho legacy]](https://github.com/zorgesho/SubnauticaMods)
+***
+**xilni**
+[[xilni's github mod page]](https://github.com/xilni/SubnauticaMods)
+
