@@ -65,3 +65,6 @@ Legacy
 ***
 **FCS**
 [[Alterra_Hub_Mod_Suite]](https://mega.nz/file/5uxhQCYS#qybvLrrxTb9E-fl9eUa8AH8mBZI97j8KFYYc3RtKHVk)
+***
+**desperationfighter**
+[[desperationfighter's mods]](https://github.com/desperationfighter/Desperationfighter-SubnauticaMods/releases)
