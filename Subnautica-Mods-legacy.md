@@ -12,7 +12,7 @@ Legacy
 
 ***
  
-[[Mr Purples legacy mods Subnautica and Belowzero]] (https://github.com/MrPurple6411/My-Subnautica-Mods/releases/tag/3.26.2022)
+[MrPurple's Legacy Mods Subnautica and BelowZero](https://github.com/MrPurple6411/My-Subnautica-Mods/releases/tag/3.26.2022)
 
 ***
  
