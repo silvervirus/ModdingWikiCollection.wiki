@@ -46,3 +46,6 @@ Legacy
 ***
 **Nitrox**
 [[Nitrox for legacy]](https://github.com/SubnauticaNitrox/Nitrox/releases)
+***
+**zorgesho**
+[[zorgesho legacy]](https://github.com/zorgesho/SubnauticaMods)
