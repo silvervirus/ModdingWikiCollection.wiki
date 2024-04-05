@@ -16,7 +16,7 @@ Legacy
 
 ***
 **DaWrecka**
-[[DaWrecka's mods Legacy]](https://github.com/DaWrecka/Beta-Mods/tree/main/Subnautica)
+[[DaWrecka's mods Legacy]](https://github.com/desperationfighter/Desperationfighter-SubnauticaMods/releases)
 
 ***
 **Metious**
