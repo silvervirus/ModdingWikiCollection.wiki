@@ -55,3 +55,6 @@ Legacy
 ***
 **jbeast291**
 [[jbeast291 legacy mods]](https://github.com/jbeast291/Subnautica-mod/releases/tag/EighthRelease)
+***
+**gurrenm3**
+1.[[RPG_Framework-for-Subnautica]](https://github.com/gurrenm3/RPG_Framework-for-Subnautica/releases/tag/1.1.2)
