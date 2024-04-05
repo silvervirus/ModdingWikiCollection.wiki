@@ -43,3 +43,6 @@ Legacy
 ***
 **Esper89**
 [[Subnautica-TerrainPatcher 0.4 legacy]](https://github.com/Esper89/Subnautica-TerrainPatcher/releases/download/v0.4/TerrainPatcher-v0.4.zip)
+***
+**Nitrox**
+[[Nitrox for legacy]](https://github.com/SubnauticaNitrox/Nitrox/releases)
