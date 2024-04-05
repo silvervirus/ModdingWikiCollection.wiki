@@ -1,7 +1,8 @@
 Legacy
 
-1. [[Lee's legacy mods](https://github.com/LeeTwentyThree/SubnauticaMods/releases/tag/Socknautica%2F1.0.0)](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/blob/main/Downloads/DownloadPages/ModDownloads-Subnautica.md)
+***
 
+[Lee23-LegacySubnauticaMods](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/blob/main/Downloads/DownloadPages/ModDownloads-Subnautica.md)
 ***
 
 **EldritchCarMaker**
