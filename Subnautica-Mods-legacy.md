@@ -59,3 +59,6 @@ Legacy
 **gurrenm3**
 1.[[RPG_Framework-for-Subnautica]](https://github.com/gurrenm3/RPG_Framework-for-Subnautica/releases/tag/1.1.2)
 2.[[Stats-Core]](https://github.com/gurrenm3/Stats-Core/releases/tag/1.0.1)
+***
+**chalkos**
+[[chalko's github mod page]](https://github.com/chalkos/Chalkos-Subnautica-Mods/blob/main/README.md)
