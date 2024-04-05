@@ -62,3 +62,6 @@ Legacy
 ***
 **chalkos**
 [[chalko's github mod page]](https://github.com/chalkos/Chalkos-Subnautica-Mods/blob/main/README.md)
+***
+**FCS**
+[[Alterra_Hub_Mod_Suite]](https://mega.nz/file/5uxhQCYS#qybvLrrxTb9E-fl9eUa8AH8mBZI97j8KFYYc3RtKHVk)
