@@ -6,7 +6,7 @@ Legacy
 4. [[EldritchCarMaker My Legacy Subnautica Mods]]https://github.com/EldritchCarMaker/My-Subnautica-Mods/blob/main/SubnauticaMods.md
 5. [[Mr Purples legacy mods Subnautica and Belowzero]] https://github.com/MrPurple6411/My-Subnautica-Mods/releases/tag/3.26.2022
 6. [[DaWrecka's mods Legacy]] https://github.com/DaWrecka/Beta-Mods/tree/main/Subnautica
-7.
+7. [[Metious's mods Legacy]] https://github.com/LeeTwentyThree/MetiousSubnauticaMods
 8.
 9.
 10.
