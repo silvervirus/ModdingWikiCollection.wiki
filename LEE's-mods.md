@@ -22,4 +22,6 @@ Subnuatica Legacy
 10.[[Shrek Levithan]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/ShrekLeviathan.zip)
 *
 11.[[Random Events]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/RandomEvents-2.0.0.zip)
+*
+12.[[MonkeySayMonkeyGet]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/MonkeySayMonkeyGet-1.0.1.zip)
 ***
