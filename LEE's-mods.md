@@ -14,17 +14,17 @@ Subnuatica Legacy
 ***
 **Other mods from lee **
 ***
-6.[[Custom Inventory Colors]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/CustomInventoryColors.zip)
+1.[[Custom Inventory Colors]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/CustomInventoryColors.zip)
 *
-7.[[Debug Helper]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/DebugHelper.zip)
+2.[[Debug Helper]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/DebugHelper.zip)
 *
-8.[[Lava Rising]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/RisingLava.zip)
+3.[[Lava Rising]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/RisingLava.zip)
 *
-9.[[MirrorWorld]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/MirrorWorld.zip)
+4.[[MirrorWorld]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/MirrorWorld.zip)
 *
-10.[[Shrek Levithan]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/ShrekLeviathan.zip)
+5.[[Shrek Levithan]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/ShrekLeviathan.zip)
 *
-11.[[MonkeySayMonkeyGet]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/MonkeySayMonkeyGet-1.0.1.zip)
+6.[[MonkeySayMonkeyGet]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/MonkeySayMonkeyGet-1.0.1.zip)
 *
-12.[[AnthCreatures]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/AnthCreatures.zip)
+7.[[AnthCreatures]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/AnthCreatures.zip)
 ***
