@@ -1,1 +1,6 @@
 Subnuatica Legacy 
+1.[[Socknautica]](https://github.com/LeeTwentyThree/SubnauticaMods/releases/download/Socknautica%2F1.0.0/Socknautica.zip)
+2.[[[[Socknautica Submarines](https://github.com/LeeTwentyThree/SubnauticaMods/releases/tag/SocknauticaSubmarinesPack%2F1.0.5)]](https://github.com/LeeTwentyThree/SubnauticaMods/releases/download/SocknauticaSubmarinesPack%2F1.0.5/SocknauticaSubmarinesPack.zip)
+3.[[Bloop and Blaza]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/Socksfor1Monsters.zip)
+4.[[ECC Library (Legacy)]](https://www.nexusmods.com/subnautica/mods/619)
+5.[[De-Extinction]](https://www.nexusmods.com/subnautica/mods/640?tab=description)
