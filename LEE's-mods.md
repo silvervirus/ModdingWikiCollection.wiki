@@ -24,6 +24,4 @@ Subnuatica Legacy
 11.[[MonkeySayMonkeyGet]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/MonkeySayMonkeyGet-1.0.1.zip)
 *
 12.[[AnthCreatures]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/AnthCreatures.zip)
-*
-13.[[MonkeySayMonkeyGet]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/MonkeySayMonkeyGet-1.0.1.zip)
 ***
