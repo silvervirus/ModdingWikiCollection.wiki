@@ -14,4 +14,6 @@ Subnuatica Legacy
 6.[[Custom Inventory Colors]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/CustomInventoryColors.zip)
 *
 7.[[Debug Helper]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/DebugHelper.zip)
+*
+8.[[Lava Rising]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/RisingLava.zip)
 ***
