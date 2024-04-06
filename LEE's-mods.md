@@ -12,7 +12,7 @@ Subnuatica Legacy
 5.[[De-Extinction]](https://www.nexusmods.com/subnautica/mods/640?tab=description)
 *
 ***
-**Other mods from lee **
+**Other mods from lee**
 ***
 1.[[Custom Inventory Colors]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/CustomInventoryColors.zip)
 *
