@@ -20,4 +20,6 @@ Subnuatica Legacy
 9.[[MirrorWorld]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/MirrorWorld.zip)
 *
 10.[[Shrek Levithan]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/ShrekLeviathan.zip)
+*
+11.[[Random Events]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/raw/main/Downloads/RandomEvents-2.0.0.zip)
 ***
