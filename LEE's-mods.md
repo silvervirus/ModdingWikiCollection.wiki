@@ -16,4 +16,8 @@ Subnuatica Legacy
 7.[[Debug Helper]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/DebugHelper.zip)
 *
 8.[[Lava Rising]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/RisingLava.zip)
+*
+9.[[MirrorWorld]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/MirrorWorld.zip)
+*
+10.[[Shrek Levithan]](https://github.com/LeeTwentyThree/Lee23-SubnauticaMods/raw/main/Downloads/ShrekLeviathan.zip)
 ***
