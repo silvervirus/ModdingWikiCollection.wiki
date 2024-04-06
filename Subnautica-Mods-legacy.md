@@ -1,7 +1,7 @@
 Legacy
 
 ***
-**LeeTwentyThree mods **
+**LeeTwentyThree mods**
 [[Lee23-LegacySubnauticaMods]](https://github.com/LeeTwentyThree/Lee23-LegacySubnauticaMods/blob/main/Downloads/DownloadPages/ModDownloads-Subnautica.md)
 [[Lee23 Socknautica + more]](https://github.com/silvervirus/ModdingWikiCollection/wiki/LEE's-mods)
 ***
