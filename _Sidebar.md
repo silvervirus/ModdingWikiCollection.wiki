@@ -7,7 +7,7 @@
 **BelowZero Mods**
 
 > 1.**Legacy**
->  [[Belowzero Legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-Legacy-mods)
+ [[Belowzero Legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-Legacy-mods)
 > 2.**2.0**
->  [[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
+  [[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
 ****
