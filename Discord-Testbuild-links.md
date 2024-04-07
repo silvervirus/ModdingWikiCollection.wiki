@@ -35,7 +35,7 @@ you need to join the Modding Discord for these links to work. Mods might already
 >
 [[Water_Machine_laser_flare_and_fabricator_No_More_Flashy]](https://cdn.discordapp.com/attachments/798579644429369444/1199056065602531328/Water_Machine_laser_flare_and_fabricator_No_More_Flashy.zip?ex=661d6ffb&is=660afafb&hm=67f3f481b0ab2f293cc954139b5b486a7ef4b56ffd5a9bfdc303d23f26d6879d&)
 >
-**PackContaints**
+**Pack Contains**
 >
 1.No Strobe Fabricator
 > 
@@ -62,7 +62,7 @@ you need to join the Modding Discord for these links to work. Mods might already
 >
 [[ihatetn931_Bz_Mod_Pack]](https://cdn.discordapp.com/attachments/798579644429369444/1198322399293214771/ihatetn931_Bz_Mod_Pack.zip?ex=6623ff33&is=66118a33&hm=064ecf5c4758fb38cabefc72f328540506a37dc8bde1f99f6ed244a9131cf401&)
 >
-**Pack Containts**
+**Pack Contains**
 >
 `1.BelowZeroAltMeter`
 >
@@ -73,3 +73,34 @@ you need to join the Modding Discord for these links to work. Mods might already
 `4.MapRoomCameraLightsBz`
 >
 `5.WaterFoodHotKeyBZ`
+>
+[[Tweaks_and_Fixes]](https://cdn.discordapp.com/attachments/798579644429369444/1198199306918830130/Tweaks_and_Fixes.zip?ex=66238c90&is=66111790&hm=cb337c0717234f448477b7d3b7b6a905ae6054d2f9e543348e4fa2265747a258&)
+>
+[[LukevoBzMods]](https://cdn.discordapp.com/attachments/798579644429369444/1197950267962966046/LukevoBzMods.zip?ex=6622a4a0&is=66102fa0&hm=327548b3b985cf48f4a3601fa58a92781b8a8d244d7dec7642b6898fce7b0c12&)
+>
+**Pack Contains**
+>
+1.ConfigurableSeaglide 
+>
+2.ExtendedMineralDetector
+>
+3.FasterGrowth
+> 
+4.FasterPdaScan
+>
+5.FasterPrawnDrill
+>
+6.FreeBeauty
+>
+7.MineralDetector
+>
+8.ConfigurableOxygenPlant
+>
+9.PropulseEverything
+>
+10.SeaglideOverCharge
+>
+11.Storageinterest
+>
+12.SuperSnowFox
+> 
