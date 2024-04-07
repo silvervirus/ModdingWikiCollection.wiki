@@ -1,38 +1,10 @@
 Subnautica Modding Server Mod Collections 
 
 
-Subnautica Mods
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
- 
-
-Belowzero mods
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-
+**Subnautia Mods**
+1. **Legacy**
+[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
+1. **2.0**
+ [[Subnautica-Mods-2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-2.0)
+****
+BelowZero Mods
