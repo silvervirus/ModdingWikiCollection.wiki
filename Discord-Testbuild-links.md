@@ -43,7 +43,7 @@ you need to join the Modding Discord for these links to work. Mods might already
 >
 3.Save My Eyes Flares Edition
 >
-4. Water Filtation Machine No More Flashy
+4.Water Filtation Machine No More Flashy
 >
 ***
 **Belowzero**
