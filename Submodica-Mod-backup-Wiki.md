@@ -1,4 +1,4 @@
-**Subnautia Mods**
+**Subnautica Mods**
 >
 1.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
 >
