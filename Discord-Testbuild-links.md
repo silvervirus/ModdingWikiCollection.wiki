@@ -1,5 +1,5 @@
 **Note**
-you need to join the Modding Discord for these links to work.
+you need to join the Modding Discord for these links to work. Mods might already be broken or uploaded to nexus or still working.
 
 **Subnautica**
 >
