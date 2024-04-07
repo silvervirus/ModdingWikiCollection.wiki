@@ -35,7 +35,7 @@ you need to join the [Modding Discord](https://discord.gg/UpWuWwq) for these lin
 >
 [[Water_Machine_laser_flare_and_fabricator_No_More_Flashy]](https://cdn.discordapp.com/attachments/798579644429369444/1199056065602531328/Water_Machine_laser_flare_and_fabricator_No_More_Flashy.zip?ex=661d6ffb&is=660afafb&hm=67f3f481b0ab2f293cc954139b5b486a7ef4b56ffd5a9bfdc303d23f26d6879d&)
 >
-**Pack Contains**
+**The ModPack Contains**
 >
 `1.No Strobe Fabricator`
 > 
@@ -62,7 +62,7 @@ you need to join the [Modding Discord](https://discord.gg/UpWuWwq) for these lin
 >
 [[ihatetn931_Bz_Mod_Pack]](https://cdn.discordapp.com/attachments/798579644429369444/1198322399293214771/ihatetn931_Bz_Mod_Pack.zip?ex=6623ff33&is=66118a33&hm=064ecf5c4758fb38cabefc72f328540506a37dc8bde1f99f6ed244a9131cf401&)
 >
-**Pack Contains**
+**The ModPack Contains**
 >
 `1.BelowZeroAltMeter`
 >
@@ -78,7 +78,7 @@ you need to join the [Modding Discord](https://discord.gg/UpWuWwq) for these lin
 >
 [[LukevoBzMods]](https://cdn.discordapp.com/attachments/798579644429369444/1197950267962966046/LukevoBzMods.zip?ex=6622a4a0&is=66102fa0&hm=327548b3b985cf48f4a3601fa58a92781b8a8d244d7dec7642b6898fce7b0c12&)
 >
-**Pack Contains**
+**The ModPack Contains**
 >
 `1.ConfigurableSeaglide`
 >
