@@ -37,13 +37,13 @@ you need to join the Modding Discord for these links to work. Mods might already
 >
 **Pack Contains**
 >
-1.No Strobe Fabricator
+`1.No Strobe Fabricator`
 > 
-2.Save My Eyes Laser Cutter
+`2.Save My Eyes Laser Cutter`
 >
-3.Save My Eyes Flares Edition
+`3.Save My Eyes Flares Edition`
 >
-4.Water Filtation Machine No More Flashy
+`4.Water Filtration Machine No More Flashy`
 >
 ***
 **Belowzero**
