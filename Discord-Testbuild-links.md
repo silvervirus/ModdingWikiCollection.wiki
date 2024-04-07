@@ -34,6 +34,17 @@ you need to join the Modding Discord for these links to work. Mods might already
 [[IslandSpawn]](https://cdn.discordapp.com/attachments/798579644429369444/1199985959522013184/IslandSpawn.zip?ex=6620d203&is=660e5d03&hm=87109f4fda0f4afcca40f49121bb5f53cb44daa30989efa3eb8c7f678e82c1f0&)
 >
 [[Water_Machine_laser_flare_and_fabricator_No_More_Flashy]](https://cdn.discordapp.com/attachments/798579644429369444/1199056065602531328/Water_Machine_laser_flare_and_fabricator_No_More_Flashy.zip?ex=661d6ffb&is=660afafb&hm=67f3f481b0ab2f293cc954139b5b486a7ef4b56ffd5a9bfdc303d23f26d6879d&)
+>
+**PackContaints**
+>
+1.No Strobe Fabricator
+> 
+2.Save My Eyes Laser Cutter
+>
+3.Save My Eyes Flares Edition
+>
+4. Water Filtation Machine No More Flashy
+>
 ***
 **Belowzero**
 >
