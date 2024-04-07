@@ -25,7 +25,7 @@ Legacy
 
 ***
 
-**Reika's sea2sea mods**
+**Reika's mods**
 1. [[Dragon_Industries]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/Dragon_Industries_-_Alterra_Division.zip)
 2. [[Sea2Sea]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/SeaToSea.zip)
 3. [[AqueousEngineering]](https://github.com/ReikaKalseki/Reika_SubnauticaModsShared/releases/download/Downloads/AqueousEngineering.zip)
