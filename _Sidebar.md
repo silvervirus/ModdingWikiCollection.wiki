@@ -1,12 +1,11 @@
 **Subnautia Mods**
+>
 1.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
-
 2. [[Subnautica-Mods-2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-2.0)
+>
 ****
 **BelowZero Mods**
 >
 1.[[Belowzero Legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-Legacy-mods)
->
->
-2. [[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
+2.[[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
 ****
