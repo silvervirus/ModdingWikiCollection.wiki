@@ -1,1 +1,1 @@
-[[TestBuilds from Discord BelowZero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-TestBuildss)
+[[TestBuilds from Discord BelowZero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-TestBuilds)
