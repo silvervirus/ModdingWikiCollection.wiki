@@ -63,3 +63,14 @@
 [[BuildInSeatruck]](https://cdn.discordapp.com/attachments/798579644429369444/1196862837117702325/BuildInSeatruck.zip?ex=661eafe1&is=660c3ae1&hm=c85a3846d8a9f4daa277f4b8c923bd57dde072e72832499ef82b1b3b4605acd1&)
 >
 [[Mr Purple's BelowZero Mods]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-TestBuilds)
+>
+**ModList for the Pack above contains **
+>
+`AIOFabricator, AllItems1x1, BaseKits, BaseLegsRemoval, BetterACU, BetterBioReactor, BetterScannerRoom, BuilderModule, `
+`BuildingTweaks, ChargeRequired, ConfigurableChunkDrops, CopperFromScanning, CreaturesFleeLess, CustomBatteries, `
+`CustomCommands, CustomCraft3, CustomHullPlates, CustomizeYourSpawns, CustomPosters, Defabricator, `
+`DropUpgradesOnDestroy, ExtraOptions, ExtravagantGifts, FabricatorNoAutoClose, GravTrapStorage, ImprovedPowerNetwork, `
+`IncreasedChunkDrops, IncreasedResourceSpawns, KeepInventoryOnDeath, NoCrosshair, NoMagicLights, NoMask, NoOxygenWarnings, `
+`PowerOrder, Pridenautica, RadialTabs, RandomCreatureSize, SolidTerrain, TechPistol, TimeEternal, ToolInspection, UnknownName, `
+`UnSlowSeaTruck, UpgradedVehicles`
+>
