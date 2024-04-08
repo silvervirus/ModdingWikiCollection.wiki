@@ -64,7 +64,7 @@
 >
 [[Mr Purple's BelowZero Mods]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-TestBuilds)
 >
-**ModList for the Pack above contains **
+**ModList for the Pack above contains**
 >
 `AIOFabricator, AllItems1x1, BaseKits, BaseLegsRemoval, BetterACU, BetterBioReactor, BetterScannerRoom, BuilderModule, `
 `BuildingTweaks, ChargeRequired, ConfigurableChunkDrops, CopperFromScanning, CreaturesFleeLess, CustomBatteries, `
