@@ -1,4 +1,4 @@
-1.[[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki)
+[[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki)
 ****
 **Subnautica Mods**
 >
