@@ -45,6 +45,8 @@ you need to join the [Modding Discord](https://discord.gg/UpWuWwq) for these lin
 >
 `4.Water Filtration Machine No More Flashy`
 >
+[[VolumeControlNautilus]](https://cdn.discordapp.com/attachments/798579644429369444/1195846413423214672/VolumeControlNautilus.zip?ex=662437c2&is=6611c2c2&hm=ffde58d6a3bf83daf0a9f21cc03fae93c6ef1778eaa9b1a52bc18bed7fade9dc&)
+[[DroneBuddy]](https://cdn.discordapp.com/attachments/798579644429369444/1193032585102766180/DroneBuddy.zip?ex=662335ad&is=6610c0ad&hm=1dbf2ec15473f93ba522cc987b9d9f59fa03a5095a927e2a8d7c3c4b0754a629&)
 ***
 **Belowzero**
 >
@@ -104,3 +106,10 @@ you need to join the [Modding Discord](https://discord.gg/UpWuWwq) for these lin
 >
 `12.SuperSnowFox`
 > 
+[[AdvancedHighlighting]](https://cdn.discordapp.com/attachments/798579644429369444/1197592163198980187/AdvancedHighlighting.zip?ex=6621571d&is=660ee21d&hm=22fff4f42f854da32a95ab3dbaa0b1bce863bc816d532463a872cbad0b6c22f1&)
+>
+[[SeaTruckNuclearRod]](https://cdn.discordapp.com/attachments/798579644429369444/1196887509909643314/SeaTruckNuclearRod.zip?ex=661ec6db&is=660c51db&hm=df42288d2e7c329f19cf7f65c80ad373ffb6ab19e5fa009862bf33dc0ef91e7c&)
+>
+[[BuildInSeatruck]](https://cdn.discordapp.com/attachments/798579644429369444/1196862837117702325/BuildInSeatruck.zip?ex=661eafe1&is=660c3ae1&hm=c85a3846d8a9f4daa277f4b8c923bd57dde072e72832499ef82b1b3b4605acd1&)
+>
+[[]]()
