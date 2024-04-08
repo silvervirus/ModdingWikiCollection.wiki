@@ -1,6 +1,5 @@
-**Subnautica Mods**
->
 1.[[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki)
+**Subnautica Mods**
 >
 2.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
 >
