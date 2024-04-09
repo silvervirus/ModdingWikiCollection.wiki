@@ -8,4 +8,4 @@
 >
 [[BetterACU_Subnautica]](https://cdn.discordapp.com/attachments/798579644429369444/1187188985454399630/BetterACU_Subnautica_v2.0.0.1.zip?ex=66206867&is=660df367&hm=4614d2f7621051eea914d78015ecc276962c37fcef02809f0b5c8cfcb9b5311e&)
 >
-[[jbeast291]](https://github.com/jbeast291/Subnautica-mod/releases/download/release11/DayCounterChip.zip)
+[[DayCounterChip]](https://github.com/jbeast291/Subnautica-mod/releases/download/release11/DayCounterChip.zip)
