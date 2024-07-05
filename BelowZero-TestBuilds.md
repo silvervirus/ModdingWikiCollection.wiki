@@ -12,21 +12,34 @@
 `**Metious's Mods Pack** `
 
 `Subnautica 2.0 and nautilus `
-
+>
 `AdditionalCyclopsLightController : add more lights to the cyclops`
+>
 `CoffeeSoundFix fixes the eating sound you got with coffee`
+>
 `ImprovedRockGrub makes the Rockgrub spawn and pickable plus Cooked and Cured versions.`
+>
 `NuclearBatteries : adds 4 new batteries and 4 new powercells `
+>
 `PassiveSeaDragon makes the SeaDragon Passive`
+>
 `PlayerAcidFix fixes when you pilot a Vehicle inside the Brine, you would take damage`
+>
 `ScannableGhostLeviathan makes the Ghost scannable`
+>
 `ScannableSeaDragon makes the SeaDragon scannable`
+>
 `SeaMothAutomaticSonar makes the Sonar automatically active.`
+>
 `SeamothBrineResist a module that protects the seamoth from the damage from the sulfur. `
+>
 `SpadeFishHitFix fixes the hitbox of the Spadefish `
+>
 
 `BelowZero bepinex and nautilus `
-`ExosuitSolarChargerBz* adds a module that charges the Pawn suit with sun. RichPresenceBZ in-game(including biome, depth, whether/what vehicle you're on), and more!`
+`ExosuitSolarChargerBz* adds a module that charges the Pawn suit with sun. 
+>
+RichPresenceBZ in-game(including biome, depth, whether/what vehicle you're on), and more!`
 [SeatruckSolar.zip](https://github.com/user-attachments/files/16104026/SeatruckSolar.zip)
 >
 [SeatruckThermal.zip](https://github.com/user-attachments/files/16104027/SeatruckThermal.zip)
