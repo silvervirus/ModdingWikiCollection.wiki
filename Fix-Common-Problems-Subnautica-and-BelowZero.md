@@ -19,8 +19,7 @@ I Downloaded The Latest Terrain Patch Now My game will not load
 > 
 Explanation 
 >
-1. 1.1.0 of Terrain Patcher isn't compatible with Terrain Extender. Says so right on the release notes that if you're using Terrain Extender, you should use v1.0.2
-And it is known that if you ignore this warning, the game gets stuck on the loading screen
+1.1.0 of Terrain Patcher isn't compatible with Terrain Extender. Says so right on the release notes that if you're using Terrain Extender, you should use v1.0.2 And it is known that if you ignore this warning, the game gets stuck on the loading screen
 >
 Fix
 >
