@@ -1,5 +1,7 @@
 [[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Submodica-Mod-backup-Wiki)
 ****
+[[How to mod Subnautica 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-mod-your-Subnautica-game)
+>
 **Subnautica Mods**
 >
 2.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
