@@ -24,3 +24,24 @@ Explanation
 Fix
 >
 1. So use v1.0.2 as advised by the creator of Terrain Patcher and it will work
+>
+I'm Playing Legacy Is Tobeys Bepinex needed 
+>
+Explanation 
+>
+Yes Its Compatible with Qmods and Legacy it shouldn't cause any problems.
+>
+I Installed Mods Throught Vortex But nothing is Showing in Game 
+>
+Fixes 
+1. Purge then Deploy Mods 
+>
+ .Purge  
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/c00b24e6-0511-45b8-a6bc-1f81f191701a
+>
+.Deploy
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/72753675-333d-4e78-8d41-c3bbd28f4be0
+>if these doesn't help Try this next
+2. Simply Restart your Computer.
