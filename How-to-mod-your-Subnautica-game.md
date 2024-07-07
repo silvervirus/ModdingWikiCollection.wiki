@@ -46,10 +46,14 @@ Enabling Bepinex Logging Console
 2. open bepinex folder 
 3. open config folder
 4. open Bepinex.cfg
+>
 ![bepinex config](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/16262319-2e3f-48ef-9795-a4745dc7b0c0)
 5. find logging Console Default setting is false
+>
 ![bepinex Logging Console](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/42254253-b261-48b3-bc7d-f7eec47d76d6)
 6. change the false to true 
+>
 ![bepinex Logging Console enabled](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/a480edd9-6f18-49ba-9d40-3d1e83ea2dbd)
+>
 7. save the file. 
 now the Black Console window will show everytime you start your game.
