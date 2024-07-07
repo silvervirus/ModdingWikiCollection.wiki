@@ -39,6 +39,11 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/f768f911-6c
 
 step four 
 Install more mods 
+1. Go to your Modding Website find your mod make sure to check the requirements.
+2. Go to your Modding Website and download a mod.
+3. Extract the mod you downloading to your Bepinex\plugins 
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/bafb5d42-2650-412b-9631-b330965a3f5e
 
 optional Step 
 Enabling Bepinex Logging Console 
