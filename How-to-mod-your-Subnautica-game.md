@@ -82,4 +82,26 @@ Go to nexus and download and install vortex
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/40a6626f-af8e-415d-9824-122b525d2460
 >
 4. Download mods with vortex 
+. download and install nautilus
+>
+
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/4bfa991c-6cc2-407e-9477-2cfc59e55b0f
+>
+. download and install a mod
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/e1a20a85-cb28-4c23-8050-f8d97ee6ccba
+Extra option steps
+> 
+Purge Mods
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/7f7fd5e4-be74-49d3-b5c6-d983d60176b1
+
+Deploy Mods 
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/be85dbc3-d878-41a5-b963-77e9e4ac15d7
+
+
+
+
+
 
