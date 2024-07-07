@@ -25,6 +25,10 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/832af555-1b
 * Discord 
 
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/d5268979-186a-4da3-853e-b7e1609c07db
+* vortex
+
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/c7de1fac-c76e-4c85-8b1f-8b88317a8afb
+
 
 Extracting Bepinex to the game folder 
 
@@ -62,3 +66,18 @@ Enabling Bepinex Logging Console
 >
 7. save the file. 
 now the Black Console window will show everytime you start your game.
+
+Second way 
+
+Vortex 
+Step one 
+Go to nexus and download and install vortex 
+>
+1. [[Vortex Download]](https://www.nexusmods.com/site/mods/1?tab=files)
+>
+2. open Vortex 
+![vortex](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/dd1eabb5-cfb2-4b89-aa54-93f94c0a184a)
+3. add a game 
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/40a6626f-af8e-415d-9824-122b525d2460
+4. Download mods with vortex 
+
