@@ -24,4 +24,4 @@ And it is known that if you ignore this warning, the game gets stuck on the load
 >
 Fix
 >
-So use v1.0.2 as advised by the creator of Terrain Patcher and it will work
+1. So use v1.0.2 as advised by the creator of Terrain Patcher and it will work
