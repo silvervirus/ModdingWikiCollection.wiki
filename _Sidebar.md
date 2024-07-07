@@ -1,5 +1,7 @@
 [[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki)
 ****
+[[Finding Your Logs]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Finding-your-Logs)
+>
 [[How to mod Subnautica 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-mod-your-Subnautica-game)
 >
 **Subnautica Mods**
