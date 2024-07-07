@@ -78,6 +78,7 @@ Go to nexus and download and install vortex
 2. open Vortex 
 ![vortex](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/dd1eabb5-cfb2-4b89-aa54-93f94c0a184a)
 3. add a game 
+>
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/40a6626f-af8e-415d-9824-122b525d2460
 4. Download mods with vortex 
 
