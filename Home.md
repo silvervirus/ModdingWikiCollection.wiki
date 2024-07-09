@@ -12,6 +12,8 @@
 ****
 **BelowZero Mods**
 >
+[[How To Mod Subnautica Below Zero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-mod-your-Subnautica-Below-Zero-game)
+>
 1.[[Belowzero Legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/BelowZero-Legacy-mods)
 >
 2.[[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
