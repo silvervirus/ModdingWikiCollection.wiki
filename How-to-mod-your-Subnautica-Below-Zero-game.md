@@ -90,11 +90,13 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/f6b49917-7a
 
 >
 4. Download mods with vortex 
-. download and install nautilus
+. download and install Bepinex
 >
-
-https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/b04cada4-a716-4f7f-9634-816c677649ce
-
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/5202688e-f624-4943-b1b0-60af322d4793
+>
+5. download and install Nautilus
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/b0a59e71-40e1-4b41-a2a6-841d1eae4f4a
 >
 . download and install a mod
 >
