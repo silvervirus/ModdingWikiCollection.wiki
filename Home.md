@@ -19,6 +19,6 @@
 2.[[BelowZero 2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Belowzero-2.0-mods)
 ****
 >
-** Fixes
+**Fixes**
 >
 [[Common Fixes To Problems]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Fix-Common-Problems-Subnautica-and-BelowZero)
