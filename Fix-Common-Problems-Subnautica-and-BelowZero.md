@@ -52,6 +52,7 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/72753675-33
 >
 ![image](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/634b830f-3135-4f65-a687-56a13e292a27)
 ^ answer
+>
 Fix
 >
 1. install the correct version of Nautilus for the right game 
