@@ -93,8 +93,7 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/f6b49917-7a
 . download and install nautilus
 >
 
-https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/d20cae3b-131a-449e-a577-006a5136b3a6
-
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/b04cada4-a716-4f7f-9634-816c677649ce
 
 >
 . download and install a mod
