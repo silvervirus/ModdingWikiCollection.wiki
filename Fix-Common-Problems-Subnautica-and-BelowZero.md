@@ -45,3 +45,16 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/c00b24e6-05
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/72753675-333d-4e78-8d41-c3bbd28f4be0
 >if these doesn't help Try this next
 2. Simply Restart your Computer.
+
+## Installing The wrong Version Of nautilus On subnautica 
+
+1. Problem 
+>
+![image](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/634b830f-3135-4f65-a687-56a13e292a27)
+^ answer
+Fix
+>
+1. install the correct version of Nautilus for the right game 
+>
+  .Bz nautilus for BelowZero
+  .SN nautilus for Subnautica
