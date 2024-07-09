@@ -58,4 +58,5 @@ Fix
 1. install the correct version of Nautilus for the right game 
 >
   .Bz nautilus for BelowZero
+>
   .SN nautilus for Subnautica
