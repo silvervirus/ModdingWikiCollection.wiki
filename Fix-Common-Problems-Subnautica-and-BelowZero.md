@@ -45,7 +45,9 @@ https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/c00b24e6-05
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/72753675-333d-4e78-8d41-c3bbd28f4be0
 >if these doesn't help Try this next
 2. Simply Restart your Computer.
-
+>
+3. making sure your vortex is updated to the latest version .
+>
 ## Installing The wrong Version Of nautilus On subnautica 
 
 1. Problem 
