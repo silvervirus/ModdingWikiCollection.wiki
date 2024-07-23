@@ -1,4 +1,7 @@
 ### Step Two
+>
+[[Next Step Modding Method Select]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-three)
+>
 ## Sign in 
 >
 ![Login](https://github.com/user-attachments/assets/e0fd5d8e-9ded-47a4-8bd2-4265c9bd5e22)
