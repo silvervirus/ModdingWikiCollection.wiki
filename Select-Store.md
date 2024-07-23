@@ -1,4 +1,4 @@
-### ### Select Your Store you own the game.
+ ### Select Your Store you own the game.
 >
 ## Steam
 >
