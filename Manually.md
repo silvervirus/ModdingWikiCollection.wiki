@@ -1,5 +1,7 @@
 ### Step Four Manual Installing Mods Method. 
 >
+[[Next Step Locate your Game Folder Steam]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Five)
+>
 ## Pre-Prep Steps 
 >
 ## Select Extract Software
@@ -19,3 +21,5 @@
 # Windows Explore(comes with operating system)
 >
 ![WindowsExplorer](https://github.com/user-attachments/assets/d0d00622-1918-4d05-bad9-8f106d353da9)
+>
+[[Next Step Locate your Game Folder Steam]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Five)
