@@ -15,4 +15,5 @@ https://github.com/user-attachments/assets/34722633-5a0a-4b47-9647-9cb00f9a78b8
 **7zip**
 >
 https://github.com/user-attachments/assets/9799155b-f177-42e5-b4fc-23b729311e21
-
+>
+[[Next Step Step Eight Enabling Bepinex Console Logging]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Eight)
