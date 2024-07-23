@@ -1,3 +1,6 @@
+Step by step Guide For Installing mods. 
+[[Step by Step Install mods]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-by-Step)
+
 First Way 
 
 Manually Installing Mods 
