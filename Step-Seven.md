@@ -1,5 +1,7 @@
 Step Seven Extract your First mod(Manual Method Selected)
 >
+[[Next Step Step Eight Enabling Bepinex Console Logging]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Eight)
+>
 ### **Note: Mods That Come with a plugins folder  can be extracted to the Bepinex folder. Mods that come with a mod folder needs to be extracted to plugins**
 >
 **Windows Explorer **
