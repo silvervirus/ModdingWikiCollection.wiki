@@ -2,5 +2,7 @@
 >
 ## Manually 
 >
+[[Step Four Manually]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Manually)
+>
 ## Automatic
 >  
