@@ -1,0 +1,61 @@
+Step by step Guide For Installing mods. 
+[[Step by Step Install mods]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-by-Step)
+
+First Way 
+
+Manually Installing Mods 
+
+Step One 
+Choose Your Extraction Software 
+* Winrar
+* 7zip  
+* Winzip
+
+Step Two 
+Find your Games Location 
+* Steam 
+
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/20875f96-d85d-43cd-934b-9357828c6acc
+
+
+Extracting Bepinex to the game folder 
+
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/b8a41171-21ac-45dd-a3fd-6c0b7184d29d
+
+
+
+Step Three 
+Extract Your First Mod 
+
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/f768f911-6c23-4fb6-b735-76feeb0f6269
+
+step four 
+Install more mods 
+1. Go to your Modding Website find your mod make sure to check the requirements.
+2. Go to your Modding Website and download a mod.
+3. Extract the mod you downloading to your Bepinex\plugins 
+>
+https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/bafb5d42-2650-412b-9631-b330965a3f5e
+
+optional Step 
+Enabling Bepinex Logging Console 
+1. go to your game folder 
+2. open bepinex folder 
+3. open config folder
+4. open Bepinex.cfg
+>
+![bepinex config](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/16262319-2e3f-48ef-9795-a4745dc7b0c0)
+5. find logging Console Default setting is false
+>
+![bepinex Logging Console](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/42254253-b261-48b3-bc7d-f7eec47d76d6)
+6. change the false to true 
+>
+![bepinex Logging Console enabled](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/a480edd9-6f18-49ba-9d40-3d1e83ea2dbd)
+>
+7. save the file. 
+now the Black Console window will show everytime you start your game.
+
+
+
+
+
