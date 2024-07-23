@@ -3,7 +3,7 @@
 >
 ## Steam
 >
-[[Steam Guide]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Steam)
+[[Steam Guide Step one]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Install-Steam)
 >
 ## Epic
 >
