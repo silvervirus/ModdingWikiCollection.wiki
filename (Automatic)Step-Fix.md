@@ -1,6 +1,6 @@
 Step Five Setup Vortex
 >
-Sign In 
+Sign In to Vortex with your Nexus account
 
 >
 Add A game
