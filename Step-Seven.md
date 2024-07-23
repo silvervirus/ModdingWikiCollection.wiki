@@ -1,6 +1,6 @@
 Step Seven Extract your First mod(Manual Method Selected)
 >
-### **Note: Mods That Come with a plugins folder  can be extracted to the Bepinex folder. Mods that come with a folder needs to be extracted to plugins**
+### **Note: Mods That Come with a plugins folder  can be extracted to the Bepinex folder. Mods that come with a mod folder needs to be extracted to plugins**
 >
 **Windows Explorer **
 >
