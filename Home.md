@@ -6,6 +6,8 @@
 >
 [[How To Mod Subnautica Below Zero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-mod-your-Subnautica-Below-Zero-game)
 >
+[[Step by Step Install mods on Subnautica]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-by-Step)
+>
 **Subnautica Mods**
 >
 2.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
