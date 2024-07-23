@@ -6,3 +6,4 @@
 >
 ## Automatic
 >  
+[[Step Four Automatic]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Automatic)
