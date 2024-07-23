@@ -14,3 +14,5 @@ create an account
 ## Sign in
 
 ![Login](https://github.com/user-attachments/assets/f72bb485-241e-44ea-9c25-cd348cf8a372)
+>
+[[Next Step Modding Method Select]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-three)
