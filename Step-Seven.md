@@ -1,5 +1,7 @@
 Step Seven Extract your First mod(Manual Method Selected)
 >
+### **Note: Mods That Come with a plugins folder  can be extracted to the Bepinex folder. Mods that come with a folder needs to be extracted to plugins**
+>
 **Windows Explorer **
 >
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/f768f911-6c23-4fb6-b735-76feeb0f6269
