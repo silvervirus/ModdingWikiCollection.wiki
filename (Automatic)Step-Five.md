@@ -1,7 +1,7 @@
 Step Five Setup Vortex
 >
+[[Next Steps Step Six Install Bepinex]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Automatic)Step-Six)
 Sign In to Vortex with your Nexus account
-
 >
 Add A game
 >
