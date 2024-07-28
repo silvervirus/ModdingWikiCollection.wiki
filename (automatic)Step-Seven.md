@@ -1,5 +1,6 @@
 ### Step Seven install your first mod vortex.
 >
+[[Next Step Step Eight Optional Steps ]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Automatic)Step-Eight)
 Install nautilus.
 >
 https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/4bfa991c-6cc2-407e-9477-2cfc59e55b0f
