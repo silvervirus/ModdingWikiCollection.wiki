@@ -1,5 +1,7 @@
 Step Two Install Steam 
 >
+[[Next Step Step Three Install Bepinex]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Mac%E2%80%90Os-X-Manual-Step-Three))
+>
 Install Steam 
 >
 
@@ -14,4 +16,5 @@ OR
 Sign-In 
 >
 ![sign in Macosx](https://github.com/user-attachments/assets/2c625cfa-bd6b-4687-9f88-bb01d9beb5ea)
-
+>
+[[Next Step Step Three Install Bepinex]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Mac%E2%80%90Os-X-Manual-Step-Three))
