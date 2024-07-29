@@ -1,5 +1,7 @@
 Step Three Install Bepinex Manually 
 >
+[[Next Step Step Four Install Nautilus]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Mac-Os-X-Both)Step-Four)
+>
 Download and Extract Bepinex 
 >
 https://github.com/user-attachments/assets/d50fb0cc-3096-4a85-9923-2ed0cae9ebf5
@@ -18,5 +20,5 @@ Allow the _**"libdoorstop_x64.dylib"**_ to run.
 >
 https://github.com/user-attachments/assets/3da32a73-d1fa-4e4c-acee-caf2f2078ca9
 
-
+[[Next Step Step Four Install Nautilus]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Mac-Os-X-Both)Step-Four)
 
