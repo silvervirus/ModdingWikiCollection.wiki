@@ -6,6 +6,8 @@ Windows
 
 Linux 
 
-
-OSX 
-
+>
+Mac-OS X 
+>
+[[Mac OS X Guide]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-One-Osx)
+>
