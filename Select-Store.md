@@ -7,7 +7,7 @@
 >
 ## Epic
 >
-[[Epic Guide Step One]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-One-Installing-Epic-(Not-ready))
+[[Epic Guide Step One]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Epic)Step-One-(Not-ready))
 >
 ## Ms-Store
 >
