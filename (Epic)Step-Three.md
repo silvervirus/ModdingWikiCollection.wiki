@@ -1,4 +1,4 @@
-Step Two 
+Step Three
 >
 Extracting Bepinex to Epic Games store 
 >
