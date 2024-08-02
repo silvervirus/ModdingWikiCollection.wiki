@@ -7,6 +7,8 @@
 >
 ## Epic
 >
+[[Epic Guide Step One]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-One-Installing-Epic-(Not-ready))
+>
 ## Ms-Store
 >
 ## Discord
