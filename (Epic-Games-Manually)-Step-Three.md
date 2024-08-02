@@ -1,4 +1,4 @@
-Step One Extracting And Install Nautilus 
+Step Three Extracting And Install Nautilus 
 >
 Winrar
 >
