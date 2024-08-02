@@ -1,5 +1,7 @@
 Step Four Extracting and Installing Your First Mod
 >
+[[Next Step Step Five Enabling Bepinex Console Logging]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Eight)
+>
 Winrar
 
 >
@@ -24,3 +26,5 @@ https://github.com/user-attachments/assets/983c79ef-bed0-4d0b-8400-98bfe6264b6c
 
 
 >
+
+[[Next Step Step Five Enabling Bepinex Console Logging]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Eight)
