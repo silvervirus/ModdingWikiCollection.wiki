@@ -12,40 +12,41 @@ Json files
 
 BelowZero 
 
-`{
-  "Name": "Subnautica: Below Zero",
-  "PackageName": "UnknownWorldsEntertainmen.SubnauticaBelowZero_bh1f6rvenfkm2",
-  "BaseNonXboxSaveLocation": "C:\\Users\\Cookay\\Desktop\\bz\\",
-  "FileTranslations": [
-    {
-      "NonXboxFilename": "${SaveSlot}\\\\${FileName}",
-      "XboxFileID": "${FileName}",
-      "ContainerName1": "${SaveSlot}",
-      "ContainerName2": "${SaveSlot}",
-      "NamedRegexGroups": [
-        "(?<SaveSlot>slot[0-9]+)",
-        "(?<FileName>[\\w,-.]+)"
-      ]
-    }
-  ]
-}`
+> `{
+>  "Name": "Subnautica: Below Zero",
+>  "PackageName": "UnknownWorldsEntertainmen.SubnauticaBelowZero_bh1f6rvenfkm2",
+>  "BaseNonXboxSaveLocation": "C:\\Users\\Cookay\\Desktop\\bz\\",
+>  "FileTranslations": [
+>    {
+>      "NonXboxFilename": "${SaveSlot}\\\\${FileName}",
+>      "XboxFileID": "${FileName}",
+>      "ContainerName1": "${SaveSlot}",
+>      "ContainerName2": "${SaveSlot}",
+>      "NamedRegexGroups": [
+>        "(?<SaveSlot>slot[0-9]+)",
+>        "(?<FileName>[\\w,-.]+)"
+>      ]
+>    }
+>  ]
+>}`
 
 >
 ##Subnautica 
 
-`  "Name": "Subnautica",
-  "PackageName": "UnknownWorldsEntertainmen.GAMEPREVIEWSubnautica_bh1f6rvenfkm2",
-  "BaseNonXboxSaveLocation": "C:\\Users\\Cookay\\Desktop\\saves\\",   <---replace this inside the program or do it manually
-  "FileTranslations": [
-    {
-      "NonXboxFilename": "${SaveSlot}\\\\${FileName}",
-      "XboxFileID": "${FileName}",
-      "ContainerName1": "${SaveSlot}",
-      "ContainerName2": "${SaveSlot}",
-      "NamedRegexGroups": [
-        "(?<SaveSlot>slot[0-9]+)",
-        "(?<FileName>[\\w,-.]+)"
-      ]
-    }
-  ]
-}`
+> `{
+> "Name": "Subnautica",
+>  "PackageName": "UnknownWorldsEntertainmen.GAMEPREVIEWSubnautica_bh1f6rvenfkm2",
+>  "BaseNonXboxSaveLocation": "C:\\Users\\Cookay\\Desktop\\saves\\",   <---replace this inside the program or do it manually
+>  "FileTranslations": [
+>    {
+>      "NonXboxFilename": "${SaveSlot}\\\\${FileName}",
+>      "XboxFileID": "${FileName}",
+>      "ContainerName1": "${SaveSlot}",
+>      "ContainerName2": "${SaveSlot}",
+>      "NamedRegexGroups": [
+>        "(?<SaveSlot>slot[0-9]+)",
+>        "(?<FileName>[\\w,-.]+)"
+>     ]
+>    }
+>  ]
+>}`
