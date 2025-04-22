@@ -5,7 +5,7 @@ Windows
 [[Windows Guide]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Windows)
 
 Linux 
-
+[[Linux Guide ]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Linux)
 >
 Mac-OS X 
 >
