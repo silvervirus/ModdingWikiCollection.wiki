@@ -7,4 +7,4 @@ https://github.com/user-attachments/assets/447d0dfd-fe68-4035-b89c-718dabd04a6d
 
 >
 
-[[Next step Extracting Nautilus]]()
+[[Next step Extracting Nautilus]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Manual-Guide-)-Extracting-Nautilus)
