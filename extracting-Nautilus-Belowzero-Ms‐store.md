@@ -1,4 +1,4 @@
-[[Next Step Extracting your First Mod BelowZero]]()
+[[Next Step Extracting your First Mod BelowZero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Extracting-Your-First-Mod-Belowzero-Ms%E2%80%90store)
 Windows Explorer
 
 >
