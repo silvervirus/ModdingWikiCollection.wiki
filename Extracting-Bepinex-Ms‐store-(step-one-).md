@@ -1,4 +1,4 @@
-[[Step One Of Extracting Bepinex Belowzero]]()
+[[Step One Of Extracting Bepinex Belowzero]](https://github.com/silvervirus/ModdingWikiCollection/wiki/extracting-Nautilus-Belowzero-Ms%E2%80%90store)
 
 [[Step Two Extracting Natuilus]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Extracting-Nautilus-Ms%E2%80%90Store)
 
