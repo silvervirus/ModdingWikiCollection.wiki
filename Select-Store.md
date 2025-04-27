@@ -11,4 +11,6 @@
 >
 ## Ms-Store
 >
+[[Ms-Store Guide Step one]]()
+>
 ## Discord
