@@ -11,6 +11,6 @@
 >
 ## Ms-Store
 >
-[[Ms-Store Guide Step one]]()
+[[Ms-Store Guide Step one]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Extracting-Bepinex-Ms%E2%80%90store-(step-one-))
 >
 ## Discord
