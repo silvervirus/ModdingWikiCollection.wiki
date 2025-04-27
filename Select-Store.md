@@ -13,4 +13,4 @@
 >
 [[Ms-Store Guide Step one]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Extracting-Bepinex-Ms%E2%80%90store-(step-one-))
 >
-## Discord
+## Discord(Discontinued - Will not work) <--- Legacy if you some how get it to work .
