@@ -1,3 +1,5 @@
+[[Next Step Extracting Your First Mod ]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Extracting-your-First-Mod-Ms%E2%80%90Store)
+
 Windows Explorer 
 >
 
