@@ -1,3 +1,19 @@
+How to Verify game files 
+>
+
+https://github.com/user-attachments/assets/9768a16f-2fe3-4df2-8089-cb8daa775a57
+
+
+>
+
+How to Open the Install Folder 
+>
+
+https://github.com/user-attachments/assets/4f519dc6-534b-4296-bf69-84f3a2540601
+
+
+>
+
 Windows Explorer
 >
 
