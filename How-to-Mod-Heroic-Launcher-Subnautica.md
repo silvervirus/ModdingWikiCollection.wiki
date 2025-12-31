@@ -15,11 +15,14 @@ Step four go to the library and find subnautica
 <>
 
 step five click the settings icon 
+>
+>
 <img width="183" height="276" alt="Screenshot settings" src="https://github.com/user-attachments/assets/27f0f951-a4af-4c49-a437-67343f6e1e16" />
 >
 >
 step six click on winecfg.
-
+>
+>
 <img width="126" height="92" alt="Screenshot from 2025-12-31 05-56-35" src="https://github.com/user-attachments/assets/6ee371e3-e73e-4c9a-a862-6a03e1d23d03" />
 
 >
