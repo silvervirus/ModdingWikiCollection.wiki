@@ -11,8 +11,11 @@ Step three install subnautica or belowzero
 >
 
 Step four go to the library and find subnautica 
+>
+>
 <img width="183" height="276" alt="Screenshot from 2025-12-31 05-56-06" src="https://github.com/user-attachments/assets/ded4102b-297e-4d52-b0d0-068ec86804fa" />
-<>
+>
+>
 
 step five click the settings icon 
 >
