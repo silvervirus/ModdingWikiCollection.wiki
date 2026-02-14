@@ -1,26 +1,24 @@
 How well do you know how to use a computer ?
 
-1
+select your level of knowledge ?
 >
-
-2
+[1](Computer-Basics)
+>  
+[2](Computer-Basics)
+>  
+[3](Computer-Basics)
+>  
+[4](Computer-Basics)
+>  
+[5](Computer-Basics)
 >
-
-3
->
-
-4
->
-
-5
->
-6
->
-7
->
-8
->
-9
->
-10
+[6](Installing-Mods)
+>  
+[7](Installing-Mods)
+>  
+[8](Installing-Mods)
+>  
+[9](Installing-Mods)
+>  
+[10](Installing-Mods)
 >
