@@ -35,10 +35,15 @@ DVI
 <img width="600" height="248" alt="image" src="https://github.com/user-attachments/assets/2cd9f334-b2fe-45af-a276-70f6fefe1c26" />
  
 >
+
 Case
+
 >
+
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/8f76a922-cb39-4cf7-b3b5-4682e27819a0" />
+
 >
+
 Explanation 
 
 >
