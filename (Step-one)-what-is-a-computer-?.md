@@ -92,6 +92,17 @@ Explanation : A keyboard is an input device originally plugged into the PS/2 slo
 
 >
 Mouse 
+
 >
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/3176a656-0d14-414f-81f4-dcf2b6af04c6" />
+
+>
+
+Explanation : The Mouse is another Input device used to control your computers operating systems Cursor its got mostly 3 buttons Left Click 
+Right Click and Middle Click plus the Roller wheel for scrolling there are ton of ways the mouse connect to the computer PS/2 , USB , USB-C , Bluetooth,2.4GHz wireless dongles. some mouse have ways to adjust sensitivity up and down with buttons unimportant for modding but important to know anyways.
+ 
+>
+
 speakers
 >
