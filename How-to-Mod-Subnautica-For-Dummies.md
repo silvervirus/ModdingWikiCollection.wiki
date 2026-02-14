@@ -2,15 +2,15 @@ How well do you know how to use a computer ?
 
 select your level of knowledge ?
 >
-[1](Computer-Basics)
+[1]()https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F
 >  
-[2](Computer-Basics)
+[2](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F)
 >  
-[3](Computer-Basics)
+[3](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F)
 >  
-[4](Computer-Basics)
+[4](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F)
 >  
-[5](Computer-Basics)
+[5](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F)
 >
 [6](Installing-Mods)
 >  
