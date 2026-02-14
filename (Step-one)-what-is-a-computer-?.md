@@ -16,6 +16,7 @@ Explanation : A keyboard is an input device originally plugged into the PS/2 slo
 >
 <img width="850" height="395" alt="image" src="https://github.com/user-attachments/assets/5971147e-f8a6-4650-8a20-455f6e3b5bfd" />
 >
+>
 Mouse 
 >
 speakers
