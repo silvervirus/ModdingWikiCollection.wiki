@@ -104,5 +104,3 @@ Right Click and Middle Click plus the Roller wheel for scrolling there are ton o
  
 >
 
-speakers
->
