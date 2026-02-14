@@ -9,6 +9,7 @@ Items in this image.
 Monitor 
 >
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/836599af-8943-422e-a689-707440e64b60" />
+
 >
 Explanation : The Monitor is what you use to view whats happening in your operating system as watching videos , playing games , or like modding subnautica. most monitors have a power plug and some ports to connect your video cables to it.
 > 
