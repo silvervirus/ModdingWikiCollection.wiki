@@ -104,3 +104,4 @@ Right Click and Middle Click plus the Roller wheel for scrolling there are ton o
  
 >
 
+[Go to Step Two Mouse Controls](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-one)-what-is-a-computer-%3F)
