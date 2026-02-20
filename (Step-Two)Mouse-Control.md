@@ -28,3 +28,6 @@
 
 <img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/df1d0d1b-19a4-4319-914d-910167eca2e1" />
 
+>
+
+[Go to Step Three Keyboard Controls](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-Two)Mouse-Control)
