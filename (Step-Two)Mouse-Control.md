@@ -30,4 +30,4 @@
 
 >
 
-[Go to Step Three Keyboard Controls](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-Two)Mouse-Control)
+[Go to Step Three Keyboard Controls](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Step-Three)-Keyboard-Controls)
