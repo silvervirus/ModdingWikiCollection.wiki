@@ -6,7 +6,7 @@
 >
 [[Step by Step Install mods on Subnautica]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-by-Step)
 >
-3.[[Subnautica-Mods-for-dummies]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-Mod-Subnautica-For-Dummies)
+[[Subnautica-Mods-for-dummies]](https://github.com/silvervirus/ModdingWikiCollection/wiki/How-to-Mod-Subnautica-For-Dummies)
 >
 **Subnautica Mods**
 >
