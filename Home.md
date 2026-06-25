@@ -1,6 +1,6 @@
 [[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Submodica-Mod-backup-Wiki)
 ****
-[[Step by Step Install mods on Subnautica and Subnautica2]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-by-Step)
+[[Step by Step Install mods on Subnautica and Subnautica2]](https://github.com/silvervirus/ModdingWikiCollection/wiki/landingpage)
 ****
 [[Finding Your Logs]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Finding-your-Logs)
 >
