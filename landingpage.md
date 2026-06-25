@@ -2,4 +2,4 @@
 
 [Subnautica](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica)
 
-[Subnautica2](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica2)
+[Subnautica 2](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica 2)
