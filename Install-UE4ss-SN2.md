@@ -6,14 +6,23 @@ Installing BepinEx
 >
 **Windows Explorer**
 >
-https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/b8a41171-21ac-45dd-a3fd-6c0b7184d29d
+
+https://github.com/user-attachments/assets/e0486a34-55d5-4ebd-a95e-c9c169d96186
+
+
 >
 **WinRar**
 >
-https://github.com/user-attachments/assets/c444cc8b-8dd8-4cc2-a21c-b043d6625438
+
+https://github.com/user-attachments/assets/77049bb5-55bc-4ef2-a991-ffde8fe75a73
+
+
 >
 **7zip**
 >
-https://github.com/user-attachments/assets/157f0949-89fa-4aa4-aaf7-2312389249c0
+
+https://github.com/user-attachments/assets/f7c97c25-71ce-4f0c-8aa9-a9d1a6eabb12
+
+
 >
 [[Next Step Step Seven Install First Mod]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Seven)
