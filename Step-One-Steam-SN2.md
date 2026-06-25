@@ -1,7 +1,7 @@
-How to find the Install Folder ?
-
+Install steam 
 >
-https://github.com/user-attachments/assets/5d9615c7-ed30-419c-82ca-319102ee1f55
+[[Step Two Sign in or Create an account]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Two)
 >
+[install steam.webm](https://github.com/user-attachments/assets/fed4a986-5d3e-4091-9d08-e329f47a6902)
 
-[[Next Step Extracting Bepinex]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(manual-Guide-)-Extracting-Bepinex)
+[[Step Two Sign in or Create an account]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Two)
