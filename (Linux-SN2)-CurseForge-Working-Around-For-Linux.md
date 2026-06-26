@@ -2,3 +2,9 @@
 >
 ### Download Install CurseForge Package Zip
 >
+[Windows CurseForge Page](https://drive.google.com/file/d/1wagq0M09oEh_-l3kpIWpT7tibMyCxceI/view?usp=drive_link)
+>
+### Note these are stright from CurseForge Website i just installed it on my WinBoat and zipped them .
+>
+### Adding CurseForge.exe as a Non-Steam Game. 
+>
