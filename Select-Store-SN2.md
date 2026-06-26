@@ -13,4 +13,3 @@
 >
 [[Ms-Store Guide Step one not ready]]()
 >
-## Discord(Discontinued - Will not work) <--- Legacy if you some how get it to work .
