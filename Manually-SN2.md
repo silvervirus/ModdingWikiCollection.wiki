@@ -8,8 +8,7 @@
 >
 # [[Winrar]](https://www.win-rar.com/download.html?&L=0) 
 >
-<img width="1919" height="1020" alt="winrarSS" src="https://github.com/user-attachments/assets/aea8f500-bb7b-4aaf-931e-d9e94a0c6f96" />
->
+<img width="1919" height="1031" alt="explorerSS" src="https://github.com/user-attachments/assets/03791dc9-bd80-48bf-beb0-a39a8b446493" />
 >
 # [[7Zip]](https://www.7-zip.org/download.html)
 >
