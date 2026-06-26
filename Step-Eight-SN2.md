@@ -14,9 +14,9 @@ optional Steps
 5. open ue4ss folder
 >
 6. open UE4SS-settings.ini
->
+
 <img width="178" height="145" alt="image" src="https://github.com/user-attachments/assets/cd5492f6-5bf6-4e2d-99a1-de4e8442d3b7" />
->
+
 5. find logging Console Default setting is false
 >
 ![bepinex Logging Console](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/42254253-b261-48b3-bc7d-f7eec47d76d6)
