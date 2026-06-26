@@ -1,6 +1,8 @@
 [[Homepage]](https://github.com/silvervirus/ModdingWikiCollection/wiki)
 ****
+>
 [[Step by Step Install mods on Subnautica and Subnautica2]](https://github.com/silvervirus/ModdingWikiCollection/wiki/landingpage)
+>
 ****
 [[Finding Your Logs]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Finding-your-Logs)
 >
@@ -14,7 +16,7 @@
 >
 1.[[Subnautica-Mods-legacy]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-legacy)
 >
-2.[[Subnautica-Mods-2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Subnautica-Mods-2.0)
+2.[[Subnautica-Mods-2.0]](https://github.com/silvervirus/ModdingWikiCollection/wiki/landingpage)
 >
 ****
 **BelowZero Mods**
