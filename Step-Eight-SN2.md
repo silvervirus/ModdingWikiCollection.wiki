@@ -2,14 +2,18 @@ Step Eight Enabling Bepinex Console Logging
 
 optional Steps 
 >
-**Enabling Bepinex Logging Console **
-1. go to your game folder 
+**Enabling ue4ss Logging Console **
+1. go to your Subnautica 2 game folder 
 >
-2. open bepinex folder
+2. open Subnautica 2 folder
 > 
-3. open config folder
+3. open Binaries folder
 >
-4. open Bepinex.cfg
+4. open Win64 folder
+>
+5. open ue4ss folder
+>
+6. open UE4SS-settings.ini
 >
 ![bepinex config](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/16262319-2e3f-48ef-9795-a4745dc7b0c0)
 5. find logging Console Default setting is false
