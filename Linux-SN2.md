@@ -1,6 +1,6 @@
 Steam
 >
-[[Steam Guide]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Manual-Guide-)-Steam)
+[[Steam Guide]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Five-SN2)
 >
 Epic 
 >
