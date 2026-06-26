@@ -9,4 +9,4 @@ This is the command you need to add to Steams launch options under properties fo
 `WINEDLLOVERRIDES="winhttp=n,b" %command%`
 >
 
-[[Next step Extracting Nautilus]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Manual-Guide-)-Extracting-Nautilus)
+[[Next step Extracting ue4ss]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Manual-Guide-)-Extracting-Nautilus)
