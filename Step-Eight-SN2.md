@@ -18,13 +18,14 @@ optional Steps
 <img width="178" height="145" alt="image" src="https://github.com/user-attachments/assets/cd5492f6-5bf6-4e2d-99a1-de4e8442d3b7" />
 
 5. find logging Console Default setting is false
->
-![bepinex Logging Console](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/42254253-b261-48b3-bc7d-f7eec47d76d6)
->
+
+<img width="1316" height="122" alt="Screenshot from 2026-06-25 17-05-11" src="https://github.com/user-attachments/assets/82951ddf-fcb7-4aef-a1f8-02f516e5773a" />
+
+
 6. change the 0 to 1
->
-![bepinex Logging Console enabled](https://github.com/silvervirus/ModdingWikiCollection/assets/20957402/a480edd9-6f18-49ba-9d40-3d1e83ea2dbd)
->
+
+<img width="536" height="112" alt="image" src="https://github.com/user-attachments/assets/14d5d37c-842c-45b9-b75c-ea128bf3d349" />
+
 7. save the file. 
 now the Black Console window will show everytime you start your game.
 >
