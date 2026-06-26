@@ -4,5 +4,5 @@
 >
 ## Windows 11 
 >
-[[Select your Store]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Select-Store-SN2))
+[[Select your Store]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Select-Store-SN2)
 >
