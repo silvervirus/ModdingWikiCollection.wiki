@@ -8,18 +8,17 @@
 >
 # [[Winrar]](https://www.win-rar.com/download.html?&L=0) 
 >
-![Winrar](https://github.com/user-attachments/assets/93fc8940-d6df-4182-bafc-f6dd857734fe)
+<img width="1919" height="1020" alt="winrarSS" src="https://github.com/user-attachments/assets/aea8f500-bb7b-4aaf-931e-d9e94a0c6f96" />
 >
-# [[WinZip]](https://www.winzip.com/en/download/winzip/)
->
-![Winzip](https://github.com/user-attachments/assets/b3b36a95-12ee-427b-9bd3-fb63e24639fc)
 >
 # [[7Zip]](https://www.7-zip.org/download.html)
 >
-![7zip](https://github.com/user-attachments/assets/db9238d1-ffa8-4823-baed-2911d4bc35ca)
+<img width="1915" height="1001" alt="7zipSS" src="https://github.com/user-attachments/assets/e6a72391-db08-4ef7-9b1c-28fe7ae75f06" />
+
 >
 # Windows Explore(comes with operating system)
 >
-![WindowsExplorer](https://github.com/user-attachments/assets/d0d00622-1918-4d05-bad9-8f106d353da9)
+<img width="1919" height="1031" alt="explorerSS" src="https://github.com/user-attachments/assets/b67ba3ff-6073-4313-bfbf-14cac23e39ad" />
+
 >
 [[Next Step Locate your Game Folder Steam]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Five-SN2)
