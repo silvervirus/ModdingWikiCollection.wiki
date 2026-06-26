@@ -1,4 +1,4 @@
-[[Next Step Step Zero Linux Launch Command]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Seven-SN2)
+[[Next Step Step Zero Linux Launch Command]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Linux-SN2)How-To-added-the-Launch-Command-Steam-%3F)
 >
 Step Six Install UE4SS(Manual Method Selected)
 >
@@ -27,6 +27,6 @@ https://github.com/user-attachments/assets/f7c97c25-71ce-4f0c-8aa9-a9d1a6eabb12
 
 
 >
-[[Next Step Step Zero Linux Launch Command]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Seven-SN2)
+[[Next Step Step Zero Linux Launch Command]](https://github.com/silvervirus/ModdingWikiCollection/wiki/(Linux-SN2)How-To-added-the-Launch-Command-Steam-%3F)
 >
 [[Next Step Step Seven Install First Mod]](https://github.com/silvervirus/ModdingWikiCollection/wiki/Step-Seven-SN2)
