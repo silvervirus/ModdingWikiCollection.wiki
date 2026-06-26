@@ -8,3 +8,7 @@
 >
 ### Adding CurseForge.exe as a Non-Steam Game. 
 >
+
+https://github.com/user-attachments/assets/c47c2839-c550-45b4-9926-20e321049ae3
+
+
