@@ -15,9 +15,7 @@ optional Steps
 >
 6. open UE4SS-settings.ini
 >
->
 <img width="178" height="145" alt="image" src="https://github.com/user-attachments/assets/cd5492f6-5bf6-4e2d-99a1-de4e8442d3b7" />
->
 >
 5. find logging Console Default setting is false
 >
